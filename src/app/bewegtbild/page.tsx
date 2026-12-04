@@ -1,4 +1,5 @@
 import FloorplanLayout from "@/components/FloorplanLayout";
+import FloorplanBarbellou from "@/components/FloorplanBarbellou";
 import brandbook from "@/brandbook.json";
 
 export default function Bewegtbild() {
@@ -13,6 +14,7 @@ export default function Bewegtbild() {
           }
         />
       ))}
+      <FloorplanBarbellou />
     </div>
   );
 }
